@@ -1,3 +1,4 @@
+import math
 print("Hola mundo")
 
 def cuadrado():
@@ -18,3 +19,13 @@ def rectangulo():
     print("Perimetro:", perimetro)
 
 rectangulo()
+
+
+def circulo():
+    r = float(input("Radio: "))
+    area = math.pi * r**2
+    perimetro = 2 * math.pi * r
+    print("Area:", area)
+    print("Perimetro:", perimetro)
+
+circulo()
